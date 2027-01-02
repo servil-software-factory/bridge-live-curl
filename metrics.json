@@ -1,0 +1,21 @@
+{
+  "name": "curl/curl",
+  "upstream": "https://github.com/curl/curl.git",
+  "branch": "master",
+  "updated_utc": "2027-01-02T18:17:07Z",
+  "commit_count": 41140,
+  "commits_ported_this_run": 3,
+  "sha1_tip": "0b36b22129f525f740906db9b19b57ac4e6521ce",
+  "sha256_tip": "2f50c8b8f2147247225192e0ce8b0817f448d6dbf3f5843089dd24b5b3731547",
+  "blake3_tip": "8h4qmvqsyvyhkkh032q7221ask249ptb7gq19m4chgrpa266g7wh",
+  "fetch_s": 0.373,
+  "bridge_s": 0.29,
+  "verify_s": 10.498,
+  "parity_verified": true,
+  "index_fetch_verified": true,
+  "bundle": {
+    "file": "curl-sha256.bundle",
+    "bytes": 113918435,
+    "sha256": "6a15527fd58a2fadd9cca21102671e878d5275ab50df9a8b624d0c494c402386"
+  }
+}
